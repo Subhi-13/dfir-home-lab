@@ -13,15 +13,16 @@ A hands-on lab log from my journey towards becoming a DFIR (Digital Forensics an
 |---|---|---|---|
 | 1 | Installing Sysmon and reading my first event (Event ID 1) | [DAY-1 README](DAY-1%20README.md) | [dfir journey day 1 screenshots](dfir%20journey%20day%201%20screenshots) |
 | 2 | Tracing processes with Sysmon ParentImage | [DAY-2 README](DAY-2%20README.md) | [2nd day lab screenshots](2nd%20day%20lab%20screenshots) |
+| 3 | Sysmon Event ID 11 (file create) and Event ID 3 (network connections) | [Day3 README](Day3_README.md) | [day 3 screenshots](day%203%20screenshots) |
 
 ## What I'm Learning
 - Reading Sysmon events in Windows Event Viewer
 - Spotting normal vs suspicious parent-child process relationships
+- Tracking file creation (Event ID 11) and network connections (Event ID 3)
 - Building a safe, snapshot-protected lab for experiments
 
 ## Up Next
 - Install SIFT Workstation and set up a host-only network
-- Practise Event Viewer filters for other Sysmon events (Event ID 3 and 11)
 - Explore free forensic tools such as FTK Imager, Autopsy and Wireshark
 
 ## Note
