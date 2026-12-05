@@ -1,33 +1,51 @@
 # DFIR Home Lab
 
-A hands-on lab log from my journey towards becoming a DFIR (Digital Forensics and Incident Response) analyst. Each day I build or test something in a safe virtual lab, record what I did, and write down what I learned.
+My hands-on journey to becoming a **Digital Forensics and Incident Response (DFIR) Analyst**. I build a home lab on my laptop with VirtualBox, do one lab task every other day, and write it up here the next day.
 
-## Lab Setup
-- **Host:** my laptop running VirtualBox
-- **Victim machine:** Windows 11 VM (`Win11-Victim`)
-- **Attacker / tools machine:** Kali Linux VM
-- **Forensics workstation:** SIFT Workstation VM (`SIFT-Workstation`)
-- **Monitoring tool:** Sysmon with the SwiftOnSecurity config
-- **Network:** NAT for internet, plus a private host-only network for the lab VMs
+## Lab environment
 
-## Daily Log
-| Day | Topic | Write-up | Screenshots |
-|---|---|---|---|
-| 1 | Installing Sysmon and reading my first event (Event ID 1) | [DAY-1 README](DAY-1%20README.md) | [dfir journey day 1 screenshots](dfir%20journey%20day%201%20screenshots) |
-| 2 | Tracing processes with Sysmon ParentImage | [DAY-2 README](DAY-2%20README.md) | [2nd day lab screenshots](2nd%20day%20lab%20screenshots) |
-| 3 | Sysmon Event ID 11 (file create) and Event ID 3 (network connections) | [Day3 README](Day3_README.md) | [day 3 screenshots](day%203%20screenshots) |
-| 4 | SIFT Workstation setup and host-only network | [Day4 README](Day4_README.md) | [day 4 screenshots](day%204%20screenshots) |
+| Machine | Purpose |
+|---|---|
+| Win11-Victim | Windows 11 Pro VM with Sysmon, used as the target machine |
+| SIFT-Workstation | Forensic workstation for analysis and packet capture |
+| Kali Linux | Existing Kali VM on the same laptop |
 
-## What I'm Learning
-- Reading Sysmon events in Windows Event Viewer
-- Spotting normal vs suspicious parent-child process relationships
-- Tracking file creation (Event ID 11) and network connections (Event ID 3)
-- Building a safe, snapshot-protected lab for experiments
-- Connecting VMs with NAT and host-only networking, and troubleshooting with ping
+Network: VirtualBox NAT plus a host-only network (192.168.56.0/24).
 
-## Up Next
-- Capture and read network traffic with Wireshark, and match it with Sysmon Event ID 3
-- Explore free forensic tools such as FTK Imager and Autopsy
+## Progress log
+
+| Day | Topic | Write-up |
+|---|---|---|
+| Day 1 | Win11-Victim VM setup and Sysmon install | [Day 1](DAY-1%20README.md) |
+| Day 2 | Sysmon Event ID 1 (process creation): whoami, hostname, ipconfig and ParentImage | [Day 2](DAY-2%20README.md) |
+| Day 3 | Sysmon Event ID 11 (file create) and Event ID 3 (network connection) | [Day 3](Day3_README.md) |
+| Day 4 | SIFT Workstation import, host-only network and ping test | [Day 4](Day4_README.md) |
+| Day 5 | Wireshark: ICMP, TCP 3-way handshake and HTTP capture | [Day 5](Day5_README.md) |
+
+## Tools used so far
+
+- VirtualBox
+- Windows 11 Pro
+- Sysmon (SwiftOnSecurity config) and Event Viewer
+- SIFT Workstation
+- Wireshark
+- Python `http.server`
+
+## Skills practised
+
+- Reading Sysmon events (process, file and network activity)
+- Building an isolated lab network
+- Capturing and filtering network traffic
+- Reading ICMP, TCP and HTTP packets
+
+## Up next
+
+- Day 6: FTK Imager and disk imaging basics
+- Autopsy for disk analysis
+
+## About
+
+Subhiksha G A, II B.Sc. Computer Science with Cyber Security. Building a public record of my DFIR learning.
 
 ## Note
 All activity happens inside isolated virtual machines for learning purposes only.
