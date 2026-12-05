@@ -46,9 +46,6 @@ Capture and read real network traffic between my two lab VMs using Wireshark, an
 
 **Key learning:** The TTL value and the payload pattern can reveal the operating system of a host, even without logging in to it.
 
-![ICMP filter](day%205%20screenshots/icmp_filter.png)
-![ICMP packet details](day%205%20screenshots/icmp_packet_details.png)
-
 ---
 
 ## Task 2: TCP 3-way handshake
@@ -74,9 +71,6 @@ The browser opened a second connection at the same time (packets 41 to 43), usin
 
 **Why `tcp.flags.syn == 1` shows only 4 packets:** it matches only packets with the SYN flag set (the SYN and the SYN-ACK of each connection). The final ACK has no SYN flag, so it is hidden.
 
-![TCP SYN filter](day%205%20screenshots/tcp_syn_filter.png)
-![TCP port 8000 filter](day%205%20screenshots/tcp_port_8000.png)
-
 ---
 
 ## Task 3: HTTP traffic
@@ -91,9 +85,6 @@ Applied the display filter `http`. 4 packets displayed out of 118.
 | 54 | `404 File not found` | SIFT has no icon, so it returns 404 |
 
 **Key learning:** HTTP is **plain text**. In the packet bytes I could read the `GET` request, the `Host` header and the `User-Agent` (which shows `Windows NT`). Anyone who can capture this traffic can read it. This is why HTTPS matters.
-
-![HTTP filter](day%205%20screenshots/http_filter.png)
-![Follow TCP stream](day%205%20screenshots/follow_tcp_stream.png)
 
 ---
 
